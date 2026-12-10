@@ -108,7 +108,7 @@ This package is a master library containing various previous packages published 
             <td>Matrix Factorization Based Dimensionality Reduction Algorithms - A Comparative Study on Spectroscopic Profiling Data [J], Analytical Chemistry, 2022. doi: 10.1021/acs.analchem.2c01922</td>
         </tr>
         <tr>
-            <td rowspan = 4>spa.cla</td>
+            <td rowspan = 5>spa.cla</td>
             <td>spa.cla.metrics</td>
             <td>classifiability analysis</td>
             <td>pyCLAMs, wCLAMs</td>
@@ -132,6 +132,12 @@ This package is a master library containing various previous packages published 
         <tr>
             <td>spa.cla.nnrw</td>
             <td>neural networks with random weights</td>
+        </tr>
+        <tr>
+            <td>spa.cla.tabular</td>
+            <td>TabNet (attentive interpretable tabular learning) for classification and regression, with seed ensembles, self-supervised pre-training and attention-mask interpretation. Requires <code>pip install spa-ds[tabnet]</code>.</td>
+            <td></td>
+            <td>TabNet versus Chemometrics in NIR and Raman Spectroscopy: Robustness and Interpretability [J]. Chemometrics and Intelligent Laboratory Systems, doi: 10.1016/j.chemolab.2026.105912</td>
         </tr>
         <tr>
             <td rowspan = 1>spa.regress</td>

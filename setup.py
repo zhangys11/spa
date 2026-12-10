@@ -17,7 +17,7 @@ setup(
     name="spa-ds",
 
     # Version number:
-    version="2.2.0",
+    version="2.3.0",
 
     # Application author details:
     author="Yinsheng Zhang (Ph.D.)",
@@ -67,6 +67,11 @@ setup(
         "asgl",
         "xgboost",
     ],
+
+    # optional extras: TabNet needs a deep-learning backend (large, hence optional)
+    extras_require={
+        "tabnet": ["torch", "pytorch-tabnet"],
+    },
 
     package_data={
         "": ["*.txt", "*.csv", "*.png", "*.jpg", "*.json"],
