@@ -1,3 +1,13 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+Quantification of cow milk in adulterated goat milk using Raman spectroscopy and machine
+learning. Microchemical Journal, 2025, 215: 114319.
+doi: 10.1016/j.microc.2025.114319
+'''
+
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator

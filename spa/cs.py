@@ -1,3 +1,28 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite these works:
+
+Adaptive compressed sensing of Raman spectroscopic profiling data for discriminative
+tasks. Talanta, 2020, 211: 120681.
+doi: 10.1016/j.talanta.2019.120681
+
+Task-adaptive eigenvector-based projection (EBP) transform for compressed sensing: A
+case study of spectroscopic profiling sensor. Analytical Science Advances, 2022, 3(1-2): 29-37.
+doi: 10.1002/ansa.202100018
+
+Compressed Sensing library for spectroscopic profiling data. Software Impacts, 2023, 16: 100492.
+doi: 10.1016/j.simpa.2023.100492
+
+Secured telemetry based on time-variant sensing matrix - An empirical study of
+spectroscopic profiling. Smart Agricultural Technology, 2023, 5: 100268.
+doi: 10.1016/j.atech.2023.100268
+
+Variational auto-encoder based deep compressed sensing on Raman spectroscopy. Smart
+Agricultural Technology, 2025, 12: 101387.
+doi: 10.1016/j.atech.2025.101387
+'''
+
 import cs1
 assert( '__version__' in cs1.__dict__ and cs1.__version__ > '0.1.1')
 

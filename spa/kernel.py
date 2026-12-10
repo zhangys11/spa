@@ -1,3 +1,13 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+Analytical chemistry kernel library for spectroscopic profiling data. Food Chemistry
+Advances, 2023, 3: 100342.
+doi: 10.1016/j.focha.2023.100342
+'''
+
 import ackl
 import ackl.metrics
 assert( '__version__' in ackl.__dict__ and ackl.__version__ >= '1.1.0')

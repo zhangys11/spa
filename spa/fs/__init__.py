@@ -1,3 +1,12 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+基于电子鼻和一维拉普拉斯卷积核的奶粉基粉产地鉴别. 现代食品科技 (Modern Food Science and Technology), 2024, 40(5): 240-246.
+doi: 10.13982/j.mfst.1673-9078.2024.5.0299
+'''
+
 import numpy as np
 import matplotlib.pyplot as plt
 

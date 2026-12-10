@@ -1,3 +1,13 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+Studying yogurt fermentation dynamics using multi-task feature selection. Journal of
+Food Composition and Analysis, 2025, 148: 108160.
+doi: 10.1016/j.jfca.2025.108160
+'''
+
 from .. import io
 import numpy as np
 import pandas as pd

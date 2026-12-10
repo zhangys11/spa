@@ -1,3 +1,18 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite these works:
+
+Building an information infrastructure of spectroscopic profiling data for food-drug
+quality and safety management. Enterprise Information Systems, 2020, 14(1): 133-155.
+doi: 10.1080/17517575.2019.1684567
+
+Machine learning-assisted matrix-assisted laser desorption/ionization time-of-flight
+mass spectrometry toward rapid classification of milk products. Journal of Dairy
+Science, 2024, 107(10): 7609-7618.
+doi: 10.3168/jds.2024-24886
+'''
+
 import os.path
 import joblib
 import numpy as np

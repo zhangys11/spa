@@ -1,3 +1,13 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+Cheese brand identification with Raman spectroscopy and sparse group LASSO. Journal of
+Food Composition and Analysis, 2025, 141: 107371.
+doi: 10.1016/j.jfca.2025.107371
+'''
+
 import numpy as np
 import pandas as pd
 from scipy.stats import norm

@@ -50,7 +50,7 @@ This package is a master library containing various previous packages published 
             <td>cs1</td>
             <td>Adaptive compressed sensing of Raman spectroscopic profiling data for discriminative tasks [J]. Talanta, 2020, doi: 10.1016/j.talanta.2019.120681
             <br/>
-            Task-adaptive eigenvector-based projection (EBP) transform for compressed sensing: A case study of spectroscopic profiling sensor [J]. Analytical Science Advances. Chemistry Europe, 2021, doi: 10.1002/ansa.202100018
+            Task-adaptive eigenvector-based projection (EBP) transform for compressed sensing: A case study of spectroscopic profiling sensor [J]. Analytical Science Advances. Chemistry Europe, 2022, doi: 10.1002/ansa.202100018
             <br/>
             Compressed Sensing library for spectroscopic profiling data [J]. Software Impacts, 2023, doi: 10.1016/j.simpa.2023.100492
             <br/>
@@ -66,8 +66,7 @@ This package is a master library containing various previous packages published 
             <td>spa.fs.nch_time_series_fs</td>
             <td>channel alignment for e-nose; multi-channel e-nose/e-tongue data fs with 1d-laplacian conv kernel</td>
             <td></td>
-            <td>基于电子鼻和一维拉普拉斯卷积核的奶粉基粉产地鉴别,2024,doi: 10.13982/j.mfst.1673-9078.2024.5.0299
-            </td>
+            <td>doi: 10.13982/j.mfst.1673-9078.2024.5.0299</td>
         </tr>
         <tr>
             <td>spa.fs.glasso</td>
@@ -79,7 +78,7 @@ This package is a master library containing various previous packages published 
             <td>spa.fs.mt</td>
             <td>Multi-task feature selection for yogurt fermentation analysis</td>
             <td />
-            <td>Studying yogurt fermentation dynamics using multi-task feature selection [J], Journal of Food Composition and Analysis, 2025, doi: 10.1016/jfca.2025.108160,</td>
+            <td>Studying yogurt fermentation dynamics using multi-task feature selection [J], Journal of Food Composition and Analysis, 2025, doi: 10.1016/j.jfca.2025.108160,</td>
         </tr>
         <tr>
             <td rowspan = 2>spa.kernel</td>
@@ -112,7 +111,7 @@ This package is a master library containing various previous packages published 
             <td>spa.cla.metrics</td>
             <td>classifiability analysis</td>
             <td>pyCLAMs, wCLAMs</td>
-            <td>A unified classifiability analysis framework based on meta-learner and its application in spectroscopic profiling data [J]. Applied Intelligence, 2021, doi: 10.1007/s10489-021-02810-8
+            <td>A unified classifiability analysis framework based on meta-learner and its application in spectroscopic profiling data [J]. Applied Intelligence, 2022, doi: 10.1007/s10489-021-02810-8
             <br/> 
             pyCLAMs: An integrated Python toolkit for classifiability analysis [J]. SoftwareX, 2022, doi: 10.1016/j.softx.2022.101007</td>
         </tr>
@@ -135,7 +134,7 @@ This package is a master library containing various previous packages published 
         </tr>
         <tr>
             <td>spa.cla.tabular</td>
-            <td>TabNet (attentive interpretable tabular learning) for classification and regression, with seed ensembles, self-supervised pre-training and attention-mask interpretation. Requires <code>pip install spa-ds[tabnet]</code>.</td>
+            <td>TabNet (attentive interpretable tabular learning) with self-supervised pre-training and attention-mask interpretation. Requires <code>pip install spa-ds[tabnet]</code>.</td>
             <td></td>
             <td>TabNet versus Chemometrics in NIR and Raman Spectroscopy: Robustness and Interpretability [J]. Chemometrics and Intelligent Laboratory Systems, doi: 10.1016/j.chemolab.2026.105912</td>
         </tr>
@@ -152,7 +151,7 @@ This package is a master library containing various previous packages published 
             <td>General data analysis pipelines.</td>
             <td></td>
             <td>
-            Building an Information Infrastructure of Spectroscopic Profiling Data for Food-Drug Quality and Safety Management [J]. Enterprise Information Systems, 2019, doi: 10.1080/17517575.2019
+            Building an Information Infrastructure of Spectroscopic Profiling Data for Food-Drug Quality and Safety Management [J]. Enterprise Information Systems, 2020, doi: 10.1080/17517575.2019.1684567
             <br/>
             Machine learning-assisted MALDI-TOF MS toward rapid classification of milk products[J]. Journal of Dairy Science, 2024, doi:10.3168/jds.2024-24886</td>
         </tr>
@@ -161,7 +160,7 @@ This package is a master library containing various previous packages published 
             <td></td>
             <td>Web-based apps. e.g., `python -m spa.gui.chaihu` will launch the app for bupleurum origin discrimination.</td>
             <td></td>
-            <td>Rapid Raman Spectroscopy Analysis Assisted with Machine Learning: A Case Study on Radix Bupleuri[J], Journal of the Science of Food and Agriculture, 2024. doi:10.1002/jsfa.14012</td>
+            <td>Rapid Raman Spectroscopy Analysis Assisted with Machine Learning: A Case Study on Radix Bupleuri[J], Journal of the Science of Food and Agriculture, 2025. doi:10.1002/jsfa.14012</td>
         </tr>
     </tbody>
 </table>

@@ -84,13 +84,18 @@ Troubleshooting
   of returning an untrained model; lower ``batch_size`` or pass
   ``drop_last=False``.
 
-References
-----------
-* Arik, S. O. and Pfister, T. TabNet: Attentive Interpretable Tabular Learning.
-  AAAI 2021, doi: 10.1609/aaai.v35i8.16826
-* TabNet versus Chemometrics in NIR and Raman Spectroscopy: Robustness and
-  Interpretability [J]. Chemometrics and Intelligent Laboratory Systems, 2026,
-  doi: 10.1016/j.chemolab.2026.105912
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+TabNet versus chemometrics in NIR and Raman spectroscopy: Robustness and
+interpretability. Chemometrics and Intelligent Laboratory Systems, 2026, 279: 105912.
+doi: 10.1016/j.chemolab.2026.105912
+
+The architecture itself is described in:
+
+TabNet: Attentive Interpretable Tabular Learning. AAAI 2021.
+doi: 10.1609/aaai.v35i8.16826
 '''
 
 import time

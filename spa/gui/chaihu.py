@@ -7,6 +7,14 @@ By default it runs on localhost (127.0.0.1), change it to app.run(host="0.0.0.0"
 The Flask quickstart docs explain this in the "Externally Visible Server" section:
     If you run the server you will notice that the server is only accessible from your own computer, not from any other in the network. This is the default because in debugging mode a user of the application can execute arbitrary Python code on your computer.
     If you have the debugger disabled or trust the users on your network, you can make the server publicly available simply by adding --host=0.0.0.0 to the command line.
+
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+Rapid Raman spectroscopy analysis assisted with machine learning: a case study on Radix
+Bupleuri. Journal of the Science of Food and Agriculture, 2025, 105(4): 2412-2419.
+doi: 10.1002/jsfa.14012
 '''
 
 

@@ -1,3 +1,14 @@
+'''
+Citation
+--------
+If you use the code and its related resources, please cite this work:
+
+Enhanced data preprocessing with novel window function in Raman spectroscopy: Leveraging
+feature selection and machine learning for raspberry origin identification.
+Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2024, 323: 124913.
+doi: 10.1016/j.saa.2024.124913
+'''
+
 #### Pre-processing ####
 from scipy import signal, sparse
 import matplotlib.pyplot as plt
