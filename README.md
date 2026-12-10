@@ -79,7 +79,7 @@ This package is a master library containing various previous packages published 
             <td>spa.fs.mt</td>
             <td>Multi-task feature selection for yogurt fermentation analysis</td>
             <td />
-            <td>Studying yogurt fermentation dynamics using multi-task feature selection, 2025, 2nd-round review</td>
+            <td>Studying yogurt fermentation dynamics using multi-task feature selection [J], Journal of Food Composition and Analysis, 2025, doi: 10.1016/jfca.2025.108160,</td>
         </tr>
         <tr>
             <td rowspan = 2>spa.kernel</td>
